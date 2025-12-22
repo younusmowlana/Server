@@ -1,0 +1,33 @@
+[Unit]
+Description=User Management API
+Requires=api.socket
+After=network.target
+[Service]
+StandardInput=tty-force
+ExecStart=/home/ii_user/miniconda/envs/um-env/bin/flask run --cert=adhoc
+Restart=always
+User=root
+# Use 'nogroup' group for Ubuntu/Debian
+# use 'nobody' group for Fedora
+Group=nogroup
+Environment=PATH=/usr/bin:/usr/local/bin
+Environment=FLASK_ENV=production
+Environment=FLASK_APP=run
+Environment=FLASK_RUN_HOST=0.0.0.0
+Environment=FLASK_RUN_PORT=5000
+Environment=DB_HOST=52.168.86.79
+Environment=DB_NAME=user_management_db
+Environment=DB_USERNAME=postgres
+Environment=DB_PASSWORD=1234
+Environment=JWT_SECRET_KEY=s3cr3t
+Environment=CLIENT_SECRET=e6o4fYcBI-K2l8jr1LCn7.w0TB2M_u_7RD
+Environment=CLIENT_ID=357143b7-6546-4fa5-a259-9fecc3db139b
+Environment=SCOPE=https://graph.microsoft.com/User.Read
+Environment=API_AUDIENCE=357143b7-6546-4fa5-a259-9fecc3db139b
+Environment=AUTHORITY=https://login.microsoftonline.com/common/
+Environment=TENANT_ID=1b3ef1b8-025c-4ee5-941f-98ddcef441be
+Environment=TENANT_WHITELIST=1b3ef1b8-025c-4ee5-941f-98ddcef441be,9188040d-6c67-4c5b-b112-36a304b66dad
+WorkingDirectory=/home/ii_user/UserManagement-API
+NonBlocking=true
+[Install]
+WantedBy=multi-user.target

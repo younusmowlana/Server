@@ -1,0 +1,28 @@
+name: inventory-env
+channels:
+  - defaults
+dependencies:
+  - python=3.8
+  - bcrypt
+  - flask
+  - cryptography
+  - flask-bcrypt
+  - flask-cors
+  - flask-sqlalchemy
+  - idna
+  - krb5
+  - libpq
+  - marshmallow
+  - psycopg2
+  - pyjwt
+  - alembic
+  - requests
+  - python-jose
+  - pip:
+      - cachelib==0.1.1
+      - flask-migrate==2.5.3
+      - flask-script==2.0.6
+      - flask-session==0.3.2
+      - msal==1.5.0
+      - python-dotenv==0.15.0
+      - pyopenssl==19.1.0
