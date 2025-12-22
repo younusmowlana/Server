@@ -1,8 +1,8 @@
-[![Build status](https://dev.azure.com/infinityinnovators/Online%20Assessment%20Tool/_apis/build/status/User%20Management/User%20Management%20API)](https://dev.azure.com/infinityinnovators/Online%20Assessment%20Tool/_build/latest?definitionId=5)
+
 
 # Introduction
 
-Common API that is called OAT API is linked with OAT Web
+Common API that is called Inventory API is linked with Inventory Web
 
 # Getting Started
 
@@ -10,20 +10,20 @@ Common API that is called OAT API is linked with OAT Web
 2. Install [Conda](https://docs.conda.io/projects/conda/en/latest/user-guide/install/download.html) as the Python package and environment manager.
 3. Import conda environment from file.
 
-`conda env create -f oat-env.yaml`
+`conda env create -f Inventory-env.yaml`
 
 # Environment Setup
 
 ### Development
 
-- Set the postgresql database credentials in [configs.properties](https://dev.azure.com/infinityinnovators/Online%20Assessment%20Tool/_git/User%20Management?path=%2Fsrc%2Futils%2Fconfigs.properties&version=GBOAT-63&line=1&lineEnd=1&lineStartColumn=2&lineEndColumn=5&lineStyle=plain).
-- Set Azure AD credentials in [configs.properties](https://dev.azure.com/infinityinnovators/Online%20Assessment%20Tool/_git/User%20Management?path=%2Fsrc%2Futils%2Fconfigs.properties&version=GBOAT-63&line=1&lineEnd=1&lineStartColumn=2&lineEndColumn=5&lineStyle=plain).
+- Set the postgresql database credentials in [configs.properties](https://dev.azure.com/infinityinnovators/Online%20Assessment%20Tool/_git/User%20Management?path=%2Fsrc%2Futils%2Fconfigs.properties&version=GBInventory-63&line=1&lineEnd=1&lineStartColumn=2&lineEndColumn=5&lineStyle=plain).
+- Set Azure AD credentials in [configs.properties](https://dev.azure.com/infinityinnovators/Online%20Assessment%20Tool/_git/User%20Management?path=%2Fsrc%2Futils%2Fconfigs.properties&version=GBInventory-63&line=1&lineEnd=1&lineStartColumn=2&lineEndColumn=5&lineStyle=plain).
 
   `export FLASK_ENV=development`
 
 ### Production
 
-- Set all [configs.properties](https://dev.azure.com/infinityinnovators/Online%20Assessment%20Tool/_git/User%20Management?path=%2Fsrc%2Futils%2Fconfigs.properties&version=GBOAT-63&line=1&lineEnd=1&lineStartColumn=2&lineEndColumn=5&lineStyle=plain) as OS system variables
+- Set all [configs.properties](https://dev.azure.com/infinityinnovators/Online%20Assessment%20Tool/_git/User%20Management?path=%2Fsrc%2Futils%2Fconfigs.properties&version=GBInventory-63&line=1&lineEnd=1&lineStartColumn=2&lineEndColumn=5&lineStyle=plain) as OS system variables
 
   `export FLASK_ENV=production`
 
@@ -47,4 +47,4 @@ Common API that is called OAT API is linked with OAT Web
 
    `flask run`
 
-4. Refer [API Documentation](https://infinityinnovators.atlassian.net/browse/OAT-44?atlOrigin=eyJpIjoiYTk1YzQ3OTJlZTZlNGJmZWE5YTQ3NmMxYjNkMTEzNjYiLCJwIjoiaiJ9) for endpoints.
+4. Refer [API Documentation](https://infinityinnovators.atlassian.net/browse/Inventory-44?atlOrigin=eyJpIjoiYTk1YzQ3OTJlZTZlNGJmZWE5YTQ3NmMxYjNkMTEzNjYiLCJwIjoiaiJ9) for endpoints.
